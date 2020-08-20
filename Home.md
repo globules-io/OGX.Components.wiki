@@ -16,7 +16,11 @@
 
 > Add new notification to the queue
 
-    notifier.showNotification({title:'New Player', body:'John Doe has joined the game!'});
+    notifier.add({title:'New Player', body:'John Doe has joined the game!'});
+
+> Clear the whole queue
+
+    notifier.clear();
 
 > Enable/disable
 
