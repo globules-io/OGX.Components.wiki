@@ -31,6 +31,9 @@
 
     OGX.Notifier.TAP
 
+### ContextMenu
+> ContextMenu is a very simple Uxi that is just a box used to display a context menu upon right click
+
 
 
 
