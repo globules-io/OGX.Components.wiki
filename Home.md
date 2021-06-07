@@ -34,7 +34,7 @@
     OGX.Notifier.TAP
 
 ### ContextMenu
-> ContextMenu is a simple context menu based on DynamicList. To use this component, set `disable_context:true` in your app `options`.
+> ContextMenu is a simple context menu based on DynamicList. To use this component, set `disable_context:true` in your [app options](https://github.com/globules-io/OGX.JS/wiki/Core#options).
 
      var cmenu = new OGX.ContextMenu({
            x:100,
