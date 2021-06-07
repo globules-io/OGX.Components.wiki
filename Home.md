@@ -32,7 +32,7 @@
     OGX.Notifier.TAP
 
 ### ContextMenu
-> ContextMenu is a simple context menu based on DynamicList. To use this component, set `disable_context:true` in your app `options`
+> ContextMenu is a simple context menu based on DynamicList. To use this component, set `disable_context:true` in your app `options`.
 
      var cmenu = new OGX.ContextMenu({
            x:100,
@@ -40,6 +40,30 @@
            callback:myCallback,
            list:[{label:'Insert Item'}, {label:'Remove Selected Item'}]
      });
+
+> Complete code creating from a View
+
+     myview.el.on(myview.touch.right, function(__e){
+           if(myview.touch.isRightClick(__e)){
+               __e.preventDefault();
+               __e.stopImmediatePropagation();
+               __e = that.event(__e);
+               if(app.cfind('ContextMenu', 'context')){
+                   app.remove('ContextMenu', 'context');
+               }                   
+               var l = [{label:'Add Class', action:'add', type:'class'}, {label:'Add Event', action:'add', type:'event'}];                             
+               app.getStage().create('ContextMenu', {
+                   id:'context',
+                   x:__e.pageX,
+                   y:__e.pageY,
+                   callback:onContextSelect,
+                   list:l
+               });
+               return false;
+           }
+       });         
+
+       function onContextSelect(__item){ ... }   
 
 
 
