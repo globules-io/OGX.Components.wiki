@@ -36,13 +36,15 @@
 ### ContextMenu
 > ContextMenu is a simple context menu based on DynamicList. To use this component, set `disable_context:true` in your [app options](https://github.com/globules-io/OGX.JS/wiki/Core#options).
 
+> Here we create a context menu and then add it as a node to the current stage
+
      var cmenu = new OGX.ContextMenu({
            x:100,
            y:100,
            callback:myCallback,
            list:[{label:'Insert Item'}, {label:'Remove Selected Item'}]
      });
-     myUxi.add(cmenu);
+     app.getStage().add(cmenu);
 
 > Complete code creating from a `View` and instancing on active `Stage` on `right click`
 
