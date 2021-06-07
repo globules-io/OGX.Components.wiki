@@ -50,7 +50,7 @@
            if(myview.touch.isRightClick(__e)){
                __e.preventDefault();
                __e.stopImmediatePropagation();
-               __e = that.event(__e);
+               __e = myview.event(__e);
                if(app.cfind('ContextMenu', 'context')){
                    app.remove('ContextMenu', 'context');
                }                   
