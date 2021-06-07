@@ -32,7 +32,17 @@
     OGX.Notifier.TAP
 
 ### ContextMenu
-> ContextMenu is a very simple Uxi that is just a box used to display a context menu upon right click
+> ContextMenu is a simple context menu based on DynamicList. To use this component, set `disable_context:true` in your app `options`
+
+     var cmenu = new OGX.ContextMenu({
+           x:100,
+           y:100,
+           callback:myCallback,
+           list:[{label:'Insert Item'}, {label:'Remove Selected Item'}]
+     });
+
+
+
 
 
 
