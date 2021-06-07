@@ -46,7 +46,7 @@
 
 > Complete code creating from a `View` and instancing on active `Stage` on `right click`
 
-     myview.el.on(myview.touch.right, function(__e){
+     myview.el.on(myview.touch.down, function(__e){
            if(myview.touch.isRightClick(__e)){
                __e.preventDefault();
                __e.stopImmediatePropagation();
