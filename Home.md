@@ -14,6 +14,8 @@
            interval:1000
      });
 
+     myUxi.add(notifier);
+
 > Add new notification to the queue
 
     notifier.add({title:'New Player', body:'John Doe has joined the game!'});
@@ -40,6 +42,7 @@
            callback:myCallback,
            list:[{label:'Insert Item'}, {label:'Remove Selected Item'}]
      });
+     myUxi.add(cmenu);
 
 > Complete code creating from a View
 
@@ -61,7 +64,7 @@
                });
                return false;
            }
-       });         
+       });        
 
        function onContextSelect(__item){ ... }   
 
