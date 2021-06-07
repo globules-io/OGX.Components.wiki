@@ -44,7 +44,7 @@
      });
      myUxi.add(cmenu);
 
-> Complete code creating from a View
+> Complete code creating from a `View` and instancing on active `Stage`
 
      myview.el.on(myview.touch.right, function(__e){
            if(myview.touch.isRightClick(__e)){
