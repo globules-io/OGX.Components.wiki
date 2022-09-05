@@ -1,5 +1,4 @@
 ### Notifier
-[Notifier](Notifier)
 > Notifier is a component to display a sliding notification on the body of the page. These are the default settings
 
      var notifier = new OGX.Notifier({
