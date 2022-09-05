@@ -4,8 +4,8 @@
 
 ## Components
 
-[Notifier](Notifier)
-[ContextMenu](ContextMenu)
+* [Notifier](Notifier)
+* [ContextMenu](ContextMenu)
 
 
 
