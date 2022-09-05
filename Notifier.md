@@ -1,23 +1,29 @@
-Notifier is a component to display a sliding notification on the body of the page. These are the default settings
+### Notifier
+[Notifier](Notifier)
+> Notifier is a component to display a sliding notification on the body of the page. These are the default settings
 
- var notifier = new OGX.Notifier({
-       message:'<span class="title">{{$title}}</span><span class="body">{{$body}}</span>',
-       el:'body',
-       read_time:4000,
-       interval:1000
- });
+     var notifier = new OGX.Notifier({
+           message:'<span class="title">{{$title}}</span><span class="body">{{$body}}</span>',
+           el:'body',
+           read_time:4000,
+           interval:1000
+     });
 
- myUxi.add(notifier);
-Add new notification to the queue
+     myUxi.add(notifier);
 
-notifier.add({title:'New Player', body:'John Doe has joined the game!'});
-Clear the whole queue
+> Add new notification to the queue
 
-notifier.clear();
-Enable/disable
+    notifier.add({title:'New Player', body:'John Doe has joined the game!'});
 
-notifier.enable();
-notifier.disable();
-When the end use taps/click the notification, an event is broadcasted with the original notification
+> Clear the whole queue
 
-OGX.Notifier.TAP
+    notifier.clear();
+
+> Enable/disable
+
+    notifier.enable();
+    notifier.disable();
+
+> When the end use taps/click the notification, an event is broadcasted with the original notification
+
+    OGX.Notifier.TAP
