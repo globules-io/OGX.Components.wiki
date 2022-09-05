@@ -8,3 +8,15 @@
 * [ContextMenu](ContextMenu)
 * [Swapper](Swapper)
 * [Timeline](Timeline)
+
+### Notifier
+> A sliding in notfication popup
+
+### ContextMenu
+> A custom context menu to display on right click
+
+### Swapper
+> An infinite horizontal scroller from a 3 x 1 box system
+
+### Timeline
+> An infinite scrollable timeline composed of months
