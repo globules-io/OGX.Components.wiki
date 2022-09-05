@@ -4,16 +4,16 @@
 
 ## Components
 
-* [Notifier](Notifier)
 * [ContextMenu](ContextMenu)
+* [Notifier](Notifier)
 * [Swapper](Swapper)
 * [Timeline](Timeline)
 
-#### Notifier
-> A sliding in notfication popup
-
 #### ContextMenu
 > A custom context menu to display on right click
+
+#### Notifier
+> A sliding in notfication popup
 
 #### Swapper
 > An infinite horizontal scroller from a 3 x 1 box system
