@@ -9,14 +9,14 @@
 * [Swapper](Swapper)
 * [Timeline](Timeline)
 
-### Notifier
+#### Notifier
 > A sliding in notfication popup
 
-### ContextMenu
+#### ContextMenu
 > A custom context menu to display on right click
 
-### Swapper
+#### Swapper
 > An infinite horizontal scroller from a 3 x 1 box system
 
-### Timeline
+#### Timeline
 > An infinite scrollable timeline composed of months
