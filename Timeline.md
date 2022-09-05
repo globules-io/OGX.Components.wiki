@@ -1,0 +1,1 @@
+> Timeline is a component that displays an infinite timeline. It uses [Swapper](Swapper)
