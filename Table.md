@@ -1,4 +1,4 @@
-> Table is a sortable table that renders content raw, or its type. Consider the array
+> Table is a sortable table that renders content raw, or render its type instead if content is not `string` or `number`. Consider the array
 
      [{"name" : "Eric", "bio" : "<p>some html</p>", "age": 30, "colors": ["red" "yellow"], "address" : {"street" ...}}, {...}]
 
