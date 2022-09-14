@@ -6,10 +6,22 @@
 
      "Eric", "</>", "30", "[...]", "{...}"
 
+### Config
+
+     {
+          "max_rows" : 30,  //max number of rows to display per page
+          "prop_search" : 10,  //number of objects cycled to gather properties
+          "list" : []  
+     }
+
+### Methods
+
+
 #### From OML
 
      {"#div:Table": {
-          "id": "my_table"
+          "id": "my_table",
+          "max_rows" : 50
      }}
 
 
