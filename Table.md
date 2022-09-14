@@ -30,12 +30,12 @@
 
      my_table.page();
 
-
-#### From OML
+### OML
 
      {"#div:Table": {
           "id": "my_table",
-          "max_rows" : 50
+          "max_rows" : 50,
+          ...
      }}
 
 
