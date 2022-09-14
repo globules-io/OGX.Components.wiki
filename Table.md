@@ -10,7 +10,7 @@
 
      {"#div:Table": {
           "id": "my_table"
-     }
+     }}
 
 
 
