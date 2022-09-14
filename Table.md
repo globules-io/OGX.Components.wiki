@@ -25,6 +25,11 @@
 
      my_table.val();
 
+#### page
+> get current page
+
+     my_table.page();
+
 
 #### From OML
 
