@@ -16,6 +16,15 @@
 
 ### Methods
 
+#### val
+> set list
+
+     my_table.val([...]);
+
+> get list
+
+     my_table.val();
+
 
 #### From OML
 
