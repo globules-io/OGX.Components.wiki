@@ -7,6 +7,7 @@
 * [ContextMenu](ContextMenu)
 * [Notifier](Notifier)
 * [Swapper](Swapper)
+* [Table](Table)
 * [Timeline](Timeline)
 
 #### ContextMenu
@@ -17,6 +18,9 @@
 
 #### Swapper
 > An infinite horizontal scroller from a 3 x 1 box system
+
+#### Table
+> A non editable sortable table
 
 #### Timeline
 > An infinite scrollable timeline composed of months
