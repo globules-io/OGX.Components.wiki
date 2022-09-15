@@ -1,6 +1,6 @@
 > Swapper is an infinite horizontal scroller that uses 3 containers and swaps them around to keep a low number of containers.
 
-#### From OML
+#### OML
 
      {"#swapper:Swapper": {
           "id": "swapper"
