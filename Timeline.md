@@ -1,5 +1,13 @@
 > Timeline is a component that displays an infinite timeline. It uses [Swapper](Swapper)
 
+### Config
+
+     {
+         "date": DATE, 
+         "cb_moved": OPTIONAL_CALLBACK, 
+         "cb_moving": OPTIONAL_CALLBACK
+     }
+
 ### Methods
 
      my_timeband.pxPerDay();     //get pixels per day
