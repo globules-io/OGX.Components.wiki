@@ -1,8 +1,13 @@
-> Table is a sortable table that renders content raw, or render its type instead if content is not `string` or `number`. Consider the array
+> Table is a sortable table that renders content raw, or render its type instead if content is not `string` or `number`. It utilizes `DynamicList` to render the inner list and `Templater` to render the rows.
 
-     [{"name" : "Eric", "bio" : "<p>some html</p>", "age": 30, "colors": ["red" "yellow"], "address" : {"street" ...}}, {...}]
+> Consider the following array
 
-> will be rendered, in a row as
+     [
+          {"name" : "Eric", "bio" : "<p>some html</p>", "age": 30, "colors": ["red" "yellow"], "address" : {"street" ...}}, 
+          {...}
+     ]
+
+> the first row will be rendered as (skipping the HTML rendering and object/array)
 
      "Eric", "</>", "30", "[...]", "{...}"
 
