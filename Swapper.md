@@ -18,6 +18,10 @@
           reeturn html;
      }
 
+#### Methods
+
+     swapper.move(px);
+ 
 
      
 
