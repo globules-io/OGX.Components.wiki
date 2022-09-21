@@ -12,6 +12,7 @@
 
      my_timeband.pxPerDay();     //get pixels per day
      my_timeband.date(__date);   //sets or gets current date
+     my_timeband.move(__days);   //Move by X days
      my_timeband.render();       //renders   
      my_timeband.zoomIn();       //zoom in
      my_timeband.zoomOut();      //zoom out
