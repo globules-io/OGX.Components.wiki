@@ -1,4 +1,4 @@
-> Timeline is a component that displays an infinite timeline. It uses [Swapper](Swapper)
+> Timeband is a component that displays an infinite timeline. It uses [Swapper](Swapper)
 
 ### Config
 
