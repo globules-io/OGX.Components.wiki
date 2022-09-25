@@ -8,7 +8,7 @@
 * [Notifier](Notifier)
 * [Swapper](Swapper)
 * [Table](Table)
-* [Timeline](Timeline)
+* [Timeband](Timeband)
 
 #### ContextMenu
 > A custom context menu to display on right click
