@@ -1,4 +1,4 @@
-> FlexCells creates a flex container with resize-able children
+> FlexCells creates a flex container with resize-able children. FlexCells extends `Uxi` and `Placeholder`.
 
 ### OML
 
