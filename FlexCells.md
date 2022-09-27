@@ -12,7 +12,7 @@
 > The axis, either horizontal represented by `x` or vertical `y`
 
 #### min
-> The minimum size in percent that a cell can be resized down to
+> The minimal size in percent that a cell can be resized down to
 
 #### children
 > The original sizes for each children
