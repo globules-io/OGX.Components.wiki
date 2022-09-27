@@ -31,7 +31,7 @@
           ]
      }}
 
-> Another instances embedded into first
+> Another example where other instances of FlexCells are embedded into the first instance of FlexCells
 
      "mystage/cells": {
            "default:FlexCells": {
