@@ -17,6 +17,8 @@
 #### children
 > The original sizes for each children
 
+### Example
+
 > A full example with HTML Templates as sub nodes
 
      {"default:FlexCells":{
