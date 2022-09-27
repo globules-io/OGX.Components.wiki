@@ -5,6 +5,7 @@
 ## Components
 
 * [ContextMenu](ContextMenu)
+* [FlexCells](FlexCells)
 * [Notifier](Notifier)
 * [Swapper](Swapper)
 * [Table](Table)
@@ -13,8 +14,11 @@
 #### ContextMenu
 > A custom context menu to display on right click
 
+#### FlexCells
+> A flex component with resizable children
+
 #### Notifier
-> A sliding in notfication popup
+> A sliding in notification popup
 
 #### Swapper
 > An infinite horizontal scroller from a 3 x 1 box system
