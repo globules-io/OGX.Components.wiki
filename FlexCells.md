@@ -39,14 +39,14 @@
                "axis" : "x",
                "node:OML":[
                    {
-                       "default .ogx_flex_cell:FlexCells":{
+                       "default:FlexCells":{
                            "children" : ["20%", "50%", "30%"],
                            "axis" : "y"
                        }
                    }, 
                    {}, 
                    {
-                       "default .ogx_flex_cell:FlexCells":{
+                       "default:FlexCells":{
                            "children" : ["20%", "20%", "20%", "20%", "20%"],
                            "axis" : "y"
                        }
