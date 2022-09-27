@@ -31,5 +31,29 @@
           ]
      }}
 
+> Another instances embedded into first
+
+     "mystage/cells": {
+           "default:FlexCells": {
+               "children" : ["20%", "60%", "20%"],
+               "axis" : "x",
+               "node:OML":[
+                   {
+                       "default .ogx_flex_cell:FlexCells":{
+                           "children" : ["20%", "50%", "30%"],
+                           "axis" : "y"
+                       }
+                   }, 
+                   {}, 
+                   {
+                       "default .ogx_flex_cell:FlexCells":{
+                           "children" : ["20%", "20%", "20%", "20%", "20%"],
+                           "axis" : "y"
+                       }
+                   }
+               ]
+           }
+       }
+
 ### Mehods
 > This component has no method
