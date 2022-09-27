@@ -4,8 +4,18 @@
 
      {"default:FlexCells":{
           "axis" : "x",
+          "min" 10,
           "children" : ["50%", "25%", "25%"]
      }}
+
+#### axis
+> The axis, either horizontal represented by `x` or vertical `y`
+
+#### min
+> The minimum size in percent that a cell can be resized down to
+
+#### children
+> The original sizes for each children
 
 > A full example with HTML Templates as sub nodes
 
