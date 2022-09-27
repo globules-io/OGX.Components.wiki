@@ -5,6 +5,7 @@
      {"default:FlexCells":{
           "axis" : "x",
           "min" 10,
+          "template" : null,
           "children" : ["50%", "25%", "25%"]
      }}
 
