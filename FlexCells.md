@@ -18,3 +18,6 @@
                {"default:Templates.TemplateC"}
           ]
      }}
+
+### Mehods
+> This component has no method
