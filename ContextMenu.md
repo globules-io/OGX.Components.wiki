@@ -1,4 +1,3 @@
-### ContextMenu
 > ContextMenu is a simple context menu based on DynamicList. To use this component, set `disable_context:true` in your [app options](https://github.com/globules-io/OGX.JS/wiki/Core#options).
 
 > Here we create a context menu and then add it as a node to the current stage
