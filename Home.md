@@ -26,5 +26,5 @@
 #### Table
 > A non editable sortable table
 
-#### Timeline
+#### Timeband
 > An infinite scrollable timeline composed of months
