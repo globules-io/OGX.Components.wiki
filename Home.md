@@ -4,6 +4,7 @@
 
 ## Components
 
+* [Chat](Chat)
 * [ContextMenu](ContextMenu)
 * [FlexCells](FlexCells)
 * [Notifier](Notifier)
