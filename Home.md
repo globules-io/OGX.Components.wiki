@@ -12,6 +12,9 @@
 * [Table](Table)
 * [Timeband](Timeband)
 
+#### Chat
+> A prefabricated one-to-one or one-to-many chat object
+
 #### ContextMenu
 > A custom context menu to display on right click
 
