@@ -22,7 +22,7 @@
            "groups":{
                 "user":{   
                      "icon":{
-                          "default":"/img/user.png",
+                          "default": "/img/user.png",
                           "bind":{
                                "lookup": "Views.MyView",
                                "method": "getIcon",
@@ -32,4 +32,8 @@
                  }     
             }          
      }}
+
+> `groups` define each group that will be supported by the component. A group is defined per `Popup`. Popups with the same group can me merged into a single `Popup`.
+
+> In this example, we only support one group, `users`. The default `icon` for this group is set to `/img/user.png`. An icon can also be looked up by passing an object that will be present within the Popup. In this example, we lookup the icon in a view `Views.MyView` that has a method `getIcon` that returns an object. We then use the property `icon` of this object to set the icon.
 
