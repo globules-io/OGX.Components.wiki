@@ -20,8 +20,7 @@
 
 > Example
 
-     {"selector:Chat":{
-          "el":"#chat",
+     {"#chat:Chat":{
           "users":[
                {"_id":1, "first_name":"John", "last_name":"Cena"},
                {"_id":2, "first_name":"Dwayne", "last_name":"Johnson"},
