@@ -1,4 +1,4 @@
-> Docker is a component to deal with multiple Popups. It acts as a dock, or taskbar, like you would find in an operating system.
+> Docker is a component to deal with multiple Popups. It acts as a dock, or taskbar, like you would find in an operating system. It displays one icon element per Popup. Grouped Popups will also display only one icon with a count overlay of the number of Popups grouped within that one Popup.
 
 ## Stack
 
