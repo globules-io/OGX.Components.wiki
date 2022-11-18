@@ -2,7 +2,7 @@
 
 ### OML
 
-     {"seletor:Timeband":{CONFIG}}
+     {"selector:Timeband":{CONFIG}}
 
 ### Config
 
