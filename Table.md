@@ -13,7 +13,7 @@
 
 ### OML
 
-     {"#div:Table": {CONFIG}}
+     {"selector:Table": {CONFIG}}
 
 
 ### Config
