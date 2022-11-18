@@ -45,5 +45,10 @@
 
 > Docker exposes some methods to control what to add/remove but they are already automatically handled when `App` triggers events related to grouping and ungrouping popups. They are here as reference, or if you want to add more items to the Docker, that would not be Popups.
 
+     myDocker.addItem();
+     myDocker.removeItem();
+     myDocker.findItem();
+     myDocker.findShow();
+
       
 
