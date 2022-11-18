@@ -51,7 +51,7 @@
        oml['#myDiv:Chat'] = config;
        OGX.OML.render(this, oml);
 
-> Direct from an Object extending [[Uxi|Uxi]]
+> Direct from an Object extending [Uxi](https://github.com/globules-io/OGX.JS/wiki/Uxi)
       
       let chatroom = this.create('Chat', config);
 
