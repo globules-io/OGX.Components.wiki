@@ -11,6 +11,15 @@
 
      "Eric", "</>", "30", "[...]", "{...}"
 
+### OML
+
+     {"#div:Table": {
+          "id": "my_table",
+          "max_rows" : 50,
+          ...
+     }}
+
+
 ### Config
 
      {
@@ -35,13 +44,6 @@
 
      my_table.page();
 
-### OML
-
-     {"#div:Table": {
-          "id": "my_table",
-          "max_rows" : 50,
-          ...
-     }}
 
 
 
