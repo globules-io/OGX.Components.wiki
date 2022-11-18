@@ -12,3 +12,13 @@
 
 ## OML
 
+> Format
+
+     "selector:Docker":{CONFIG}
+
+> Example
+
+     {"selector:Docker":{
+          "el":"#traskbar"
+     }}
+
