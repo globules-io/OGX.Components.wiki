@@ -19,6 +19,17 @@
 > Example
 
      {"#taskbar:Docker":{
-          
+           "groups":{
+                "user":{   
+                     "icon":{
+                          "default":"/img/user.png",
+                          "bind":{
+                               "lookup": "Views.MyView",
+                               "method": "getIcon",
+                               "property": "icon" 
+                          }
+                     }
+                 }     
+            }          
      }}
 
