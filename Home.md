@@ -6,6 +6,7 @@
 
 * [Chat](Chat)
 * [ContextMenu](ContextMenu)
+* [Docker](Docker)
 * [FlexCells](FlexCells)
 * [Notifier](Notifier)
 * [Swapper](Swapper)
@@ -17,6 +18,9 @@
 
 #### ContextMenu
 > A custom context menu to display on right click
+
+#### Docker
+> A dock like component to deal with multiple Popups
 
 #### FlexCells
 > A flex component with resizable children
