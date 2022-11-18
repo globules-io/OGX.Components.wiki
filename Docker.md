@@ -14,7 +14,7 @@
 
 > Format
 
-     "selector:Docker":{CONFIG}
+     {"selector:Docker":{CONFIG}}
 
 > Example
 
