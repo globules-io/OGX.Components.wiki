@@ -13,11 +13,7 @@
 
 ### OML
 
-     {"#div:Table": {
-          "id": "my_table",
-          "max_rows" : 50,
-          ...
-     }}
+     {"#div:Table": {CONFIG}}
 
 
 ### Config
