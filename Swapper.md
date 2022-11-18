@@ -4,7 +4,7 @@
 
      {"#swapper:Swapper": {
           "id": "swapper"
-     }
+     }}
 
 ### Set map at runtime
 
