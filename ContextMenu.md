@@ -2,7 +2,7 @@
 
 > Here we create a context menu and then add it as a node to the current stage
 
-     var cmenu = new OGX.ContextMenu({
+     const cmenu = new OGX.ContextMenu({
            x:100,
            y:100,
            callback:myCallback,
