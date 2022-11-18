@@ -1,5 +1,9 @@
 > Timeband is a component that displays an infinite timeline. It uses [Swapper](Swapper)
 
+### OML
+
+     {"seletor:Timeband":{CONFIG}}
+
 ### Config
 
      {
@@ -23,9 +27,5 @@
      my_timeband.onMoved = function(){};
      my_timeband.onRender = function(){};
 
-### OML
 
-     {"#yDiv:Timeband":{
-
-     }}
 
