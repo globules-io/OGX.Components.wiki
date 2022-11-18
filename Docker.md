@@ -18,7 +18,7 @@
 
 > Example
 
-     {"selector:Docker":{
-          "el":"#traskbar"
+     {"#taskbar:Docker":{
+          
      }}
 
