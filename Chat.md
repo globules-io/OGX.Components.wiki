@@ -16,7 +16,7 @@
 
 > Format
 
-     "selector:Chat":{CONFIG}
+     {"selector:Chat":{CONFIG}}
 
 > Example
 
