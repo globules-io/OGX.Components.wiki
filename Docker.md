@@ -39,3 +39,5 @@
 
 > An icon can also be looked up by passing an object that will be present within the Popup. In this example, we lookup the icon in a view `Views.MyView` present within the Popup, that has a method `getIcon` that returns an object. We then use the property `icon` of this object to set the icon.
 
+> You can of course name your method as you please, as long as it returns an object.
+
