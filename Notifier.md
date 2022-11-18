@@ -1,6 +1,6 @@
 > Notifier is a component to display a sliding notification on the body of the page. These are the default settings
 
-     var notifier = new OGX.Notifier({
+     const notifier = new OGX.Notifier({
            message:'<span class="title">{{$title}}</span><span class="body">{{$body}}</span>',
            el:'body',
            read_time:4000,
