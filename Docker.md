@@ -61,5 +61,9 @@
 
      myDocker.findShow(_CLASS_, _ID_);
 
+## Events
+
+     OGX.Docker.SHOW
+
       
 
