@@ -75,4 +75,14 @@
        
 
 ### Mehods
-> This component has no method
+
+#### renderAt
+> Render cell given position, starting from the left for `x` axis and top for `y` axis. It's not needed to call `clearAt`.
+
+     myFlexCells.renderAt(1, some_oml);
+
+#### clearAt
+> Clearcell given position, starting from the left for `x` axis and top for `y` axis. 
+
+     myFlexCells.clearAt(2);
+
