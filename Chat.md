@@ -87,7 +87,7 @@
 ## Message Format
 > The expected message format is the following
 
-     {from:_USER_ID_, body:_STRING_, date:_STRING_}
+     {from:_USER_ID_, body:_STRING_, date:_STRING_, image:_OPTIONAL_STRING_, video:_OPTIONAL_STRING_}
 
 ## Events
 
