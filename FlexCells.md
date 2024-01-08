@@ -21,6 +21,10 @@
 #### template/html
 > This component extends the `Template` class, so you can also render HTML or a template, and use the elements of the template instead of having the component creating some. The component in this case expects all first children element to be flex-items.
 
+### Events
+ 
+     OGX.FlexCells.RESIZE
+
 ### Example
 
 > A full example with HTML Templates as sub nodes
