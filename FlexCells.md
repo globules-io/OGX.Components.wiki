@@ -86,3 +86,13 @@
 
      myFlexCells.clearAt(2);
 
+#### cellSize
+> Get the current cell sizes
+
+     myFlexCells.cellSize(); 
+     //['50%', '50%'] 
+
+> Set a cell size (cell index, size)
+
+     myFlexCells.cellSize(0, 30%);
+
