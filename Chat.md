@@ -84,6 +84,16 @@
      chatroom.getScroller(); //Return the OGX.Scroller instance
      chatroom.clear();  //Clear all messages   
 
+## Media & Attach
+> By default, `media` is set to true, this means images and videos are supported. To activate `attachments`, set the `attach` parameter such as
+
+      ...,
+      media: true,
+      attach: { width: 500, height: 500 }
+
+> You can set your own target width and height of your liking. The image will be resized to match these values.
+
+
 ## Message Format
 > The expected message format is the following
 
