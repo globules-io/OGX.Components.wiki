@@ -21,8 +21,22 @@
      {
           "max_rows" : 30,  //max number of rows to display per page
           "prop_search" : 10,  //number of objects cycled to gather properties
-          "list" : []  
+          "key" : "_id", //a unique key shared by each record
+          "list" : [],
+          "mapping" : false //optional, see mapping
      }
+
+#### Mapping
+> You can map your fields to display them with a different label and in a desired order
+
+     {
+          ...,
+          "mapping" : {
+                "some_property" : {"label" : "Some Property", "index" : 1},
+                "other_property" : {"label" : "Other Property", "index" : 0}
+           }
+      }
+
 
 ### Methods
 
