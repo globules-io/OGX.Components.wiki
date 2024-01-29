@@ -13,7 +13,11 @@
 > The axis, either horizontal represented by `x` or vertical `y`
 
 #### min
-> The minimal size in percent that a cell can be resized down to
+> The minimal size in percent that a cell can be resized down to, can be expressed as a single value, or array of values
+
+   min: '20%',
+   min: 200,
+   min: [100, '20%']
 
 #### children
 > The original sizes for each children
