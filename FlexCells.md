@@ -27,7 +27,33 @@
 > This component extends the `Template` class, so you can also render HTML or a template, and use the elements of the template instead of having the component creating some. The component in this case expects all first children element to be flex-items.
 
 #### auto hide
-> Set auto_hide to true to hide a resizer if a nearby cell is set to 0
+> Set auto_hide to true to hide a resizer if a nearby cell is set to 0     
+
+### Mehods
+
+#### renderAt
+> Render cell given position, starting from the left for `x` axis and top for `y` axis. It's not needed to call `clearAt`.
+
+     myFlexCells.renderAt(1, some_oml);
+
+#### clearAt
+> Clearcell given position, starting from the left for `x` axis and top for `y` axis. 
+
+     myFlexCells.clearAt(2);
+
+#### cellSize
+> Get the current cell sizes
+
+     myFlexCells.cellSize(); 
+     //['50%', '50%'] 
+
+> Set a cell size (cell index, size)
+
+     myFlexCells.cellSize(0, 30%);
+
+> Set all cell sizes
+
+    myFlexCells.cellSize(['10%', '90%']);
 
 ### Events
  
@@ -81,35 +107,5 @@
            }
        }
 
-
-
-
-       
-
-### Mehods
-
-#### renderAt
-> Render cell given position, starting from the left for `x` axis and top for `y` axis. It's not needed to call `clearAt`.
-
-     myFlexCells.renderAt(1, some_oml);
-
-#### clearAt
-> Clearcell given position, starting from the left for `x` axis and top for `y` axis. 
-
-     myFlexCells.clearAt(2);
-
-#### cellSize
-> Get the current cell sizes
-
-     myFlexCells.cellSize(); 
-     //['50%', '50%'] 
-
-> Set a cell size (cell index, size)
-
-     myFlexCells.cellSize(0, 30%);
-
-> Set all cell sizes
-
-    myFlexCells.cellSize(['10%', '90%']);
   
 
