@@ -6,6 +6,7 @@
           "axis" : "x",
           "min" : 10,
           "template" : null,
+          "auto_hide" : false,
           "children" : ["50%", "25%", "25%"]
      }}
 
@@ -24,6 +25,9 @@
 
 #### template/html
 > This component extends the `Template` class, so you can also render HTML or a template, and use the elements of the template instead of having the component creating some. The component in this case expects all first children element to be flex-items.
+
+#### auto hide
+> Set auto_hide to true to hide a resizer if a nearby cell is set to 0
 
 ### Events
  
@@ -103,4 +107,9 @@
 > Set a cell size (cell index, size)
 
      myFlexCells.cellSize(0, 30%);
+
+> Set all cell sizes
+
+    myFlexCells.cellSize(['10%', '90%']);
+  
 
