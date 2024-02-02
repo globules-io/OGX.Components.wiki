@@ -7,6 +7,7 @@
 * [Chat](Chat)
 * [ContextMenu](ContextMenu)
 * [Docker](Docker)
+* [Flip](Flip)
 * [FlexCells](FlexCells)
 * [Notifier](Notifier)
 * [Swapper](Swapper)
@@ -21,6 +22,9 @@
 
 #### Docker
 > A dock like component to deal with multiple Popups
+
+#### Flip
+> A component to generate and flip between 2 OML trees
 
 #### FlexCells
 > A flex component with resizable children
