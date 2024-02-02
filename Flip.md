@@ -6,6 +6,11 @@
          "node:OML" : [OML_A, OML_B]
      }}
 
+### Methods
+
+     myFlip.flip();
+
+
 ### Example
 
      {"default:Flip":{
