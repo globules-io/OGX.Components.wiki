@@ -21,10 +21,14 @@
      {
           "max_rows" : 30,  //max number of rows to display per page
           "prop_search" : 10,  //number of objects cycled to gather properties
-          "key" : "_id", //a unique key shared by each record
+          "key" : "_id", //a unique key shared by each record          
           "list" : [],
+          "mode" : "row|item", //optional, see mode
           "mapping" : false //optional, see mapping
      }
+
+#### Mode
+> Table has 2 selection mode, either the whole record using `row`, of a property/value combo using `item`
 
 #### Mapping
 > You can map your fields to display them with a different label and in a desired order
