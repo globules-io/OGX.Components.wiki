@@ -8,7 +8,8 @@
 
 ### Methods
 
-     myFlip.flip();
+     myFlip.flip(); //flips
+     myFlip.val(); //returns side, either 0 or 1
 
 
 ### Example
