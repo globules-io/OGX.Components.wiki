@@ -6,7 +6,7 @@
           "axis" : "x",
           "min" : 10,
           "template" : null,
-          "auto_hide" : false,
+          "auto_hide" : true,
           "children" : ["50%", "25%", "25%"]
      }}
 
