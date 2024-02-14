@@ -49,7 +49,7 @@
 
 > Set a cell size (cell index, size)
 
-     myFlexCells.cellSize(0, 30%);
+     myFlexCells.cellSize(0, '30%');
 
 > Set all cell sizes
 
