@@ -53,7 +53,12 @@
 
 > Set all cell sizes
 
-    myFlexCells.cellSize(['10%', '90%']);
+     myFlexCells.cellSize(['10%', '90%']);
+
+#### flatten `1.4.0+`
+> Collapses the cells in a column without resize
+
+     myFlexCells.flatten(true|false);
 
 ### Events
  
