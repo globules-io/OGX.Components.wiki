@@ -10,6 +10,13 @@
 
      Templater
 
+## Config
+
+     {
+           anim_show: 'fade slide',
+           groups : {...}
+     }
+
 ## OML
 
 > Format
