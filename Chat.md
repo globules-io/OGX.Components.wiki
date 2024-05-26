@@ -42,7 +42,8 @@
           restrict:_BOOLEAN_|_RESTRICT_OBJECT_, //the restriction configuration,
           date_format:_STRING_, //Moment.js compatible format, defaults to 'YYYY-MM-DD h:mm:ss A'
           messages:_ARRAY_ //the array of objects representing the messages of the conversation,
-          url_encode:_BOOL_, //set to true to automatically url encode/decode the body of the message
+          url_encode:_BOOL_, //set to true to automatically url encode/decode the body of the message,
+          readonly: _BOOL_, //show hides the input box
      };
 
 > As an OML node
@@ -83,6 +84,7 @@
      chatroom.setCompose(_STRING); //Prefill the body in the composer area
      chatroom.getScroller(); //Return the OGX.Scroller instance
      chatroom.clear();  //Clear all messages   
+     chatroom.readOnly(_BOOL_); //hides or shows input box
 
 ## Media & Attach
 > By default, `media` is set to true, this means images and videos are supported. To activate `attachments`, set the `attach` parameter such as
