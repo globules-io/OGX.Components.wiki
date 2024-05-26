@@ -43,7 +43,7 @@
           date_format:_STRING_, //Moment.js compatible format, defaults to 'YYYY-MM-DD h:mm:ss A'
           messages:_ARRAY_ //the array of objects representing the messages of the conversation,
           url_encode:_BOOL_, //set to true to automatically url encode/decode the body of the message,
-          readonly: _BOOL_, //show hides the input box
+          read_only: _BOOL_, //show hides the input box
      };
 
 > As an OML node
