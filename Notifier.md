@@ -9,9 +9,9 @@
 
      myUxi.add(notifier);
 
-> Add new notification to the queue
+> Add new notification to the queue (`callback` is optional)
 
-    notifier.add({title:'New Player', body:'John Doe has joined the game!'});
+    notifier.add({title:'New Player', body:'John Doe has joined the game!', callback: function(){} });
 
 > Clear the whole queue
 
