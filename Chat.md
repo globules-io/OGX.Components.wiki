@@ -80,7 +80,7 @@
      chatroom.setMessages(_ARRAY_); //Set conversation messages
      chatroom.prependMessages(_ARRAY_); //Prepend messages
      chatroom.addMessage(_MSG_OBJ_); //Add a new message
-     chatroom.userTyping(_BOOL_, _ID_); //Show a user as currently typing or not
+     chatroom.typing(_BOOL_, _ID_); //Show a user as currently typing or not
      chatroom.setCompose(_STRING); //Prefill the body in the composer area
      chatroom.getScroller(); //Return the OGX.Scroller instance
      chatroom.clear();  //Clear all messages   
