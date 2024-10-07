@@ -5,7 +5,7 @@
      const listpopup = new OGX.ListPopup({
           list: _INSTANCE_OF_DYNAMIC_LIST_, 
           content: {
-              oml: _OML_OF_CONTENT_TO_RENDER
+              oml: _OML_OF_CONTENT_TO_RENDER_
           }
       });
 
