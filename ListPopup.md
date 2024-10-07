@@ -9,3 +9,15 @@
           }
       });
 
+### Methods
+
+> Get the instance of `DynamicList`
+
+      listpopup.list()
+
+> Set the instance of `DynamicList`
+
+      listpopup.list(_DYNAMIC_LIST_INSTANCE_)
+     
+     
+
