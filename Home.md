@@ -9,6 +9,7 @@
 * [Docker](Docker)
 * [Flip](Flip)
 * [FlexCells](FlexCells)
+* [ListPopup](ListPopup)
 * [Notifier](Notifier)
 * [Swapper](Swapper)
 * [Table](Table)
