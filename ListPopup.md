@@ -13,7 +13,7 @@
 
 > Get the instance of `DynamicList`
 
-      listpopup.list()
+      const list = listpopup.list();
 
 > Set the instance of `DynamicList`
 
