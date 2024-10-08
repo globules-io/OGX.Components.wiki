@@ -19,13 +19,21 @@
 
 ### Methods
 
+#### List
+
 > Get the instance of `DynamicList`
 
       const list = listpopup.list();
 
 > Set the instance of `DynamicList`
 
-      listpopup.list(_DYNAMIC_LIST_INSTANCE_)
+      listpopup.list(_DYNAMIC_LIST_INSTANCE_);
+
+#### Content
+
+> Set the content to be displayed
+
+      listpopup.content(_OML_CONTENT_);
      
      
 
