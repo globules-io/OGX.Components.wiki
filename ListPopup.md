@@ -5,7 +5,7 @@
      const listpopup = new OGX.ListPopup({
           list: _INSTANCE_OF_DYNAMIC_LIST_, 
           mode: 'auto',
-          content: _OML_TO_RENDER_,
+          content: _CONTENT_TO_RENDER_,
           render_mode: _INT_
       });
 
@@ -35,7 +35,17 @@
 
 > Set the content as OML to be displayed
 
-      listpopup.content(_OML_CONTENT_);
+      listpopup.content(_CONTENT_);
+
+> Example
+ 
+     listpopup.content({
+          oml: {'default:Views.MyView':{
+               template: 'MyView',
+               data : {...}
+          }}
+     });
+  
 
 #### Open
 
