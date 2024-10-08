@@ -10,7 +10,7 @@
       });
 
 #### Mode
-> Defaults to `auto` which handles the list selection. Set it to `manual` to call the `open` method when desired.
+> Defaults to `auto` which handles the list selection. Set it to `manual` to call the `open` method when desired instead.
 
 #### Render Modes
 > ListPopup offers different render modes, so you can adjust depending on the complexity of what you are rendering
