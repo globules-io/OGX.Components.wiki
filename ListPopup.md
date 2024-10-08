@@ -35,7 +35,7 @@
 
 #### Content
 
-> Set the content to be displayed
+> Set the content as OML to be displayed
 
       listpopup.content(_OML_CONTENT_);
 
