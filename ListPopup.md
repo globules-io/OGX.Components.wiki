@@ -4,11 +4,15 @@
 
      const listpopup = new OGX.ListPopup({
           list: _INSTANCE_OF_DYNAMIC_LIST_, 
+          mode: 'auto',
           content: {
               oml: _OML_OF_CONTENT_TO_RENDER_
           },
           render_mode: _INT_
       });
+
+#### Mode
+> Defaults to `auto` which handles the list selection. Set it to `manual` to call the `open` method when desired.
 
 #### Render Modes
 > ListPopup offers different render modes, so you can adjust depending on the complexity of what you are rendering
@@ -34,6 +38,12 @@
 > Set the content to be displayed
 
       listpopup.content(_OML_CONTENT_);
+
+#### Open
+
+> Call this method to open the desired list element. This is only relevant in `manual` mode
+
+      listpopup.open(_LIST_ITEM_, _LIST_ELEMENT_);
      
      
 
