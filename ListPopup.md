@@ -4,10 +4,14 @@
 
      const listpopup = new OGX.ListPopup({
           list: _INSTANCE_OF_DYNAMIC_LIST_, 
+          parent: _OPTIONAL_PARENT_UXI_,
           mode: 'auto',
           content: _CONTENT_TO_RENDER_,
           render_mode: _INT_
       });
+
+#### Parent
+> Ignored if `list` is set. If set, the component is added as a child of declared parent `Uxi`.
 
 #### Mode
 > Defaults to `auto` which handles the list selection. Set it to `manual` to call the `open` method when desired instead.
