@@ -4,6 +4,7 @@
 
      {"default:FlexCells":{
           "axis" : "x",
+          "axis_swap" : false,
           "min" : 10,
           "template" : null,
           "auto_hide" : true,
