@@ -11,7 +11,17 @@
      }}
 
 #### axis
-> The axis, either horizontal represented by `x` or vertical `y`
+> The axis, either horizontal represented by `x` or vertical `y`. This can later be set using 
+
+     myFlexCells.axis(x|y);
+
+##### axis_swap `1.47.0+`
+> You can also live swap the axis based on the width of the component.  In the following swap config, the axis is set to `y` when the width of the component is under `480` and to `x` when the component is larger than `480`
+
+      "axis_swap" : {
+            "0" : "y",
+            "480" : "x"
+       }
 
 #### min
 > The minimal size in percent that a cell can be resized down to, can be expressed as a single value, or array of values
