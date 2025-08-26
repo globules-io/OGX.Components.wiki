@@ -8,6 +8,7 @@
 * [ContextMenu](ContextMenu)
 * [Docker](Docker)
 * [Flip](Flip)
+* [FlipBook](FlipBook)
 * [FlexCells](FlexCells)
 * [ListPopup](ListPopup)
 * [Notifier](Notifier)
@@ -26,6 +27,9 @@
 
 #### Flip
 > A component to generate and flip between 2 OML trees
+
+#### FlipBook
+> A component to generate a book with flip-able pages
 
 #### FlexCells
 > A flex component with resizable children
