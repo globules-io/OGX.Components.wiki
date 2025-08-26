@@ -33,7 +33,6 @@
 ## Create
 
      let config = {
-          el:_SELECTOR_, //required, the selector for the HTML element
           users:_ARRAY_, //an array of objects representing a list of users
           key:_STRING_, //the unique property such as an id common to the list of users
           user:_KEY_, //the current user respecting the key property,
