@@ -15,7 +15,7 @@
           //__pt holds the absolute and relative points
           //compute and return some html based on __pt
           let html = YOUR_HTML;
-          reeturn html;
+          return html;
      }
 
 ### Methods
