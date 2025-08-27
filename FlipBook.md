@@ -6,6 +6,16 @@
          "node:OML" : [ ... ]
      }}
 
+### Methods
+#### index
+> Get current page
+
+      myFlipBook.index();
+
+> Flip pages until index __n and wait __delay (ms) between flips
+
+     myFlipBook.index(__n, __delay);
+
 ### Events
 
      OGX.FlipBook.FLIP 
