@@ -26,7 +26,10 @@
      {"default:FlipBook":{
          "node:OML" : [
              {"default:Html":{
-                "html" : "Front Cover"
+                "html" : "Front Outer Cover"
+             }},
+             {"default:Html":{
+                "html" : "Front Inner Cover"
              }},
              {"default:Html":{
                 "html" : "Page 1"
@@ -35,7 +38,10 @@
                 "html" : "Page 2"
              }},
              {"default:Html":{
-                "html" : "Back Cover"
+                "html" : "Back Inner Cover"
+             }}
+             {"default:Html":{
+                "html" : "Back Outer Cover"
              }}
          ]
      }}
