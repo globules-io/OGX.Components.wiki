@@ -12,7 +12,7 @@
 
       myFlipBook.index();
 
-> Flip pages until index __n and wait __delay (ms) between flips
+> Flip pages until index __n and wait __delay (ms - defaults to 100) between flips.
 
      myFlipBook.index(__n, __delay);
 
