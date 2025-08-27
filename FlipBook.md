@@ -39,7 +39,7 @@
              }},
              {"default:Html":{
                 "html" : "Back Inner Cover"
-             }}
+             }},
              {"default:Html":{
                 "html" : "Back Outer Cover"
              }}
