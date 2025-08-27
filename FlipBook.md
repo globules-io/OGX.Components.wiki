@@ -26,13 +26,16 @@
      {"default:FlipBook":{
          "node:OML" : [
              {"default:Html":{
-                "html" : "Page A"
+                "html" : "Front Cover"
              }},
              {"default:Html":{
-                "html" : "Page B"
+                "html" : "Page 1"
              }},
              {"default:Html":{
-                "html" : "Page C"
+                "html" : "Page 2"
+             }},
+             {"default:Html":{
+                "html" : "Back Cover"
              }}
          ]
      }}
