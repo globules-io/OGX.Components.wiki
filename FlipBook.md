@@ -6,8 +6,9 @@
          "node:OML" : [ ... ]
      }}
 
-### Defaults
+### Config Default
 
+     {
         index: 0,
         capture: false,       
         callbacks:{
@@ -15,6 +16,7 @@
         },
         display: null,
         displays: null
+     }
 
 ### Methods
 #### index
