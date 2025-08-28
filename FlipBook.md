@@ -6,6 +6,16 @@
          "node:OML" : [ ... ]
      }}
 
+### Defaults
+
+        index: 0,
+        capture: false,       
+        callbacks:{
+            change: null
+        },
+        display: null,
+        displays: null
+
 ### Methods
 #### index
 > Get current page
@@ -15,6 +25,18 @@
 > Flip pages until index __n and wait __delay (ms - defaults to 100) between flips.
 
      myFlipBook.index(__n, __delay);
+
+#### render
+
+> Render sheets from OML
+
+     myFlipBook.render(__oml, __data);
+
+#### list
+
+> Render sheets from a list (display must be set)
+
+     myFlipBook.list(__list);
 
 ### Events
 
