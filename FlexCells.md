@@ -38,7 +38,7 @@
 #### template/html
 > This component extends the `Template` class, so you can also render HTML or a template, and use the elements of the template instead of having the component creating some. The component in this case expects all first children element to be flex-items.
 
-#### target
+#### target `1.9.0+`
 > If you wish to target specific children as cells, you can pass a CSS class
 
 #### auto hide
