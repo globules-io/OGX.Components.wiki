@@ -7,6 +7,7 @@
           "axis_swap" : false,
           "min" : 10,
           "template" : null,
+          "target" : null,
           "auto_hide" : true,
           "children" : ["50%", "25%", "25%"]
      }}
@@ -36,6 +37,9 @@
 
 #### template/html
 > This component extends the `Template` class, so you can also render HTML or a template, and use the elements of the template instead of having the component creating some. The component in this case expects all first children element to be flex-items.
+
+#### target
+> If you wish to target specific children as cells, you can pass a CSS class
 
 #### auto hide
 > Set auto_hide to true to hide a resizer if a nearby cell is set to 0     
