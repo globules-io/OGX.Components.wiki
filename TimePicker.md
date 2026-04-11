@@ -31,12 +31,12 @@ https://github.com/user-attachments/assets/aee19d1b-cad5-4d5c-a3ea-7f3c52ec6d59
      }
 
 ### Limits
-> You can set non overlapping time ranges for which it is possible to set/select time. They are expressed in 24H time format.
+> You can set non overlapping time ranges for which it is possible to set/select time. They are expressed in 24H time format, such as
 
-   {     
-        min: '17:00',
-        max: '21:00'
-   }  
+     {     
+          min: '17:00',
+          max: '21:00'
+     }  
 
 ### Methods
 
