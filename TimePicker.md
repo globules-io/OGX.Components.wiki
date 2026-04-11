@@ -7,6 +7,7 @@
 ### Config
 
      {
+         "precision" : 15,
          "time": "09:00", 
          "cb_change": OPTIONAL_CALLBACK
      }
@@ -17,4 +18,4 @@
      
 ### Callbacks
 
-     my_timeband.onChange = function(){};
+     my_timeband.onChange = ()=>{};
