@@ -13,6 +13,7 @@ https://github.com/user-attachments/assets/aee19d1b-cad5-4d5c-a3ea-7f3c52ec6d59
          "time": "09:00",  //in 24h time, default to current time,
          "limits": {
                "render": true,    
+               "limit": true,
                "list": [
                     {     
                          min: '08:00',
