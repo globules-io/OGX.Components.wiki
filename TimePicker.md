@@ -8,8 +8,10 @@
 
      {
          "precision" : 15, //in minutes
-         "time": "09:00",  //in 24h time
-         "cb_change": OPTIONAL_CALLBACK
+         "time": "09:00",  //in 24h time,
+         "callbacks" : {
+              "change": OPTIONAL_CALLBACK
+         }
      }
 
 ### Methods
