@@ -8,7 +8,7 @@
 
      {
          "precision" : 15, //in minutes
-         "time": "09:00",  //in 24h time,
+         "time": "09:00",  //in 24h time, default to current time,
          "callbacks" : {
               "change": OPTIONAL_CALLBACK
          }
