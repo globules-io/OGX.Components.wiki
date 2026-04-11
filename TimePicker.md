@@ -7,14 +7,14 @@
 ### Config
 
      {
-         "precision" : 15,
-         "time": "09:00", 
+         "precision" : 15, //in minutes
+         "time": "09:00",  //in 24h time
          "cb_change": OPTIONAL_CALLBACK
      }
 
 ### Methods
 
-     my_timeband.val(__time);   //sets or gets current time
+     my_timeband.val(__time);   //sets or gets current time (24h time)
      
 ### Callbacks
 
