@@ -16,8 +16,8 @@
 
 ### Methods
 
-     my_timeband.val(__time);   //sets or gets current time (24h time)
+     my_time_picker.val(__time);   //sets or gets current time (24h time)
      
 ### Callbacks
 
-     my_timeband.onChange = ()=>{};
+     my_time_picker.onChange = ()=>{};
