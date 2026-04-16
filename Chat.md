@@ -80,11 +80,11 @@
       let config = {
           ..., 
           display_mode:OGX.Chat.DISPLAY_PICTURE,
-          picture_key:'image',
+          keys{picture:'image', ...},
           ...
      };
 
-> Note that _Chat_ will fallback into displaying a user initials if the picture_key property is not found on a user or if it is set to false
+> Note that _Chat_ will fallback into displaying a user initials if the `keys.picture` property is not found on a user or if it is set to false
     
 ## Get/Set
 
