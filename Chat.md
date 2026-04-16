@@ -26,7 +26,13 @@
                {"_id":2, "first_name":"Dwayne", "last_name":"Johnson"},
                {"_id":3, "first_name":"Vin", "last_name":"Diesel"}
            ],
-           "key":"_id",
+           "keys":{
+                "id":"_id",
+                "from": "user",
+                "first_name": "first_name",
+                "last_name": "last_name",
+                "picture": ""
+           },
            "user":1
      }}
 
@@ -34,10 +40,9 @@
 
      let config = {
           users:_ARRAY_, //an array of objects representing a list of users
-          key:_STRING_, //the unique property such as an id common to the list of users
+          keys:_OBJECT_, //see keys
           user:_KEY_, //the current user respecting the key property,
-          display_mode:_STATIC_, //the display mode to use for users, defaults to initials
-          picture_key:_STRING_, //the common property for the picture in picture display mode
+          display_mode:_STATIC_, //the display mode to use for users, defaults to initials         
           restrict:_BOOLEAN_|_RESTRICT_OBJECT_, //the restriction configuration,
           date_format:_STRING_, //Moment.js compatible format, defaults to 'YYYY-MM-DD h:mm:ss A'
           messages:_ARRAY_ //the array of objects representing the messages of the conversation,
@@ -57,7 +62,16 @@
 
 > Independently
 
-     let chatroom = OGX.Object.create('Chat', config);
+      let chatroom = OGX.Object.create('Chat', config);
+
+### Keys
+> Set keys accordingly to your needs
+> `id` is the unique user key, defaults to `_id`
+> `from` is the key in the message that links to a user
+> `first_name` is the first name key of a user, defaults to `first_name`
+> `last_name` is the last name key of a user, defaults to `last_name`
+> `picture` is the picture key of a user, defaults to empty string
+
 
 ### Display Modes
 
