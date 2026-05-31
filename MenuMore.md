@@ -10,7 +10,7 @@
 ### Config Default
 
      {
-        display: {
+          display: {
                html: '{{$label}}'
           },
           callbacks: {
