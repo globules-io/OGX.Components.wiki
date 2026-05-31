@@ -1,1 +1,1 @@
-## MenuMore
+> MenuMore is a component to display a 3 dots icon that opens a DynamicList submenu when touched/clicked
