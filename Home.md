@@ -11,6 +11,7 @@
 * [FlipBook](FlipBook)
 * [FlexCells](FlexCells)
 * [ListPopup](ListPopup)
+* [MenuMore](MenuMore)
 * [Notifier](Notifier)
 * [Swapper](Swapper)
 * [Table](Table)
