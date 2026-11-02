@@ -87,9 +87,9 @@
           "axis" : "x",
           "children" : ["50%", "25%", "25%"],
           "node:OML":[
-               {"default:Templates.TemplateA"},
-               {"default:Templates.TemplateB"},
-               {"default:Templates.TemplateC"}
+               {"default:Templates.TemplateA":{}},
+               {"default:Templates.TemplateB":{}},
+               {"default:Templates.TemplateC":{}}
           ]
      }}
 
